@@ -1,0 +1,12 @@
+ATIVIDADE PRÁTICA DE GIT
+Aluno: Manuella Benetti 
+
+Comandos praticados:
+git clone
+git status
+git branch
+git checkout
+git restore
+git add
+git commit
+git push
